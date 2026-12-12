@@ -21,7 +21,7 @@
   "devDependencies": {
     "@types/node": "^26.6.11",
     "@types/w3c-web-serial": "^1.0.9",
-    "fflate": "0.8.3",
+    "fflate": "0.8.4",
     "typescript": "^7.0.2",
     "vite": "^8.4.0",
     "vitest": "^5.1.2"
